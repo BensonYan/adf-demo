@@ -8,10 +8,10 @@
 			"server": "aws-0-ap-southeast-2.pooler.supabase.com",
 			"port": 5432,
 			"database": "postgres",
-			"username": "postgres.rgooevftulbxauarxayk",
+			"username": "postgres.lwufftzegvnjalzecaem",
 			"sslMode": 2,
 			"authenticationType": "Basic",
-			"encryptedCredential": "ew0KICAiVmVyc2lvbiI6ICIyMDE3LTExLTMwIiwNCiAgIlByb3RlY3Rpb25Nb2RlIjogIktleSIsDQogICJTZWNyZXRDb250ZW50VHlwZSI6ICJQbGFpbnRleHQiLA0KICAiQ3JlZGVudGlhbElkIjogIkRBVEFGQUNUT1JZQDEyMzQyRDU3LTI5RDMtNDUxMi05QTlGLTEwMkUyRTQzQ0QzQ18yNzk3OTY5ZC1hOGVkLTRkOWEtOTllMy01NTkwOTY2N2IyNWYiDQp9"
+			"encryptedCredential": "ew0KICAiVmVyc2lvbiI6ICIyMDE3LTExLTMwIiwNCiAgIlByb3RlY3Rpb25Nb2RlIjogIktleSIsDQogICJTZWNyZXRDb250ZW50VHlwZSI6ICJQbGFpbnRleHQiLA0KICAiQ3JlZGVudGlhbElkIjogIkRBVEFGQUNUT1JZQDc1QTQxQkFGLTU0NEYtNDc5Ri04NTdFLUQzMTlBRDlEREExNF84ODMwY2ViNy1jOGYyLTRiNDctOWU2Ny0xODk3M2NlNTdhNWEiDQp9"
 		}
 	}
 }
